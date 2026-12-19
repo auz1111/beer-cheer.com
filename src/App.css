@@ -1872,3 +1872,245 @@
   margin: 0 0 0.25rem !important;
   font-size: 0.9rem;
 }
+
+/* ---------- Watch Face Landing Page (/watch-face) ---------- */
+.watch-face-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 0%, #2a1d0d 0%, #120d08 55%, #0a0806 100%);
+  color: #f8efe0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.wf-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.wf-hero {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 3rem;
+}
+
+.wf-logo-link {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.wf-logo {
+  max-width: 240px;
+  height: auto;
+}
+
+.wf-pill {
+  display: inline-block;
+  font-family: 'Michroma', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: #f2b705;
+  border: 1px solid rgba(242, 183, 5, 0.45);
+  background: rgba(242, 183, 5, 0.1);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.wf-hero h1 {
+  font-family: 'Michroma', sans-serif;
+  font-size: clamp(1.85rem, 4vw, 2.75rem);
+  margin: 0 0 1rem;
+  color: #fff8eb;
+}
+
+.wf-lead {
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: rgba(248, 239, 224, 0.86);
+  margin: 0 auto 1.75rem;
+}
+
+.wf-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.wf-btn-primary,
+.wf-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.wf-btn-primary {
+  background: #f2b705;
+  color: #16110a;
+}
+
+.wf-btn-secondary {
+  border: 1px solid rgba(248, 239, 224, 0.32);
+  color: #f8efe0;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.wf-btn-primary:hover,
+.wf-btn-secondary:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.wf-subnote {
+  font-size: 0.88rem;
+  color: rgba(248, 239, 224, 0.65);
+}
+
+.wf-subnote a,
+.wf-specs a {
+  color: #f2b705;
+}
+
+.wf-themes,
+.wf-gallery,
+.wf-specs {
+  margin-bottom: 3rem;
+}
+
+.wf-themes h2,
+.wf-gallery h2,
+.wf-specs h2 {
+  font-family: 'Michroma', sans-serif;
+  font-size: 1.25rem;
+  text-align: center;
+  margin: 0 0 1.4rem;
+  color: #f2b705;
+}
+
+.wf-theme-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.wf-theme-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(248, 239, 224, 0.15);
+  font-size: 0.92rem;
+}
+
+.wf-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+.wf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.4rem;
+}
+
+.wf-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(242, 183, 5, 0.18);
+  border-radius: 18px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.wf-bezel {
+  width: 210px;
+  height: 210px;
+  padding: 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #2f2f34 0%, #141416 70%, #070708 100%);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.5), inset 0 1px 2px rgba(255, 255, 255, 0.14);
+}
+
+.wf-bezel img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: block;
+}
+
+.wf-card-body {
+  width: 100%;
+}
+
+.wf-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.wf-card-head h3 {
+  font-size: 1.02rem;
+  margin: 0;
+  color: #fff8eb;
+}
+
+.wf-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #f2b705;
+  background: rgba(242, 183, 5, 0.12);
+  border: 1px solid rgba(242, 183, 5, 0.35);
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.wf-card-body p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(248, 239, 224, 0.78);
+}
+
+.wf-specs {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(248, 239, 224, 0.12);
+  border-radius: 16px;
+  padding: 1.6rem 1.8rem;
+}
+
+.wf-specs ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.65rem;
+  line-height: 1.55;
+  color: rgba(248, 239, 224, 0.86);
+}
+
+.wf-privacy-callout {
+  background: rgba(242, 183, 5, 0.08);
+  border-left: 4px solid #f2b705;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.wf-privacy-callout h2 {
+  margin-top: 0;
+}

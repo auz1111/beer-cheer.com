@@ -5,6 +5,7 @@ import 'quill/dist/quill.snow.css'
 import { sanitizeHtml } from './sanitizeHtml'
 import { initLegacyBubbleCanvas } from './legacy/bubble'
 import { initLegacyBottleAnimations } from './legacy/bottles'
+import WatchFacePage from './WatchFacePage'
 
 const merchItems = [
   {
@@ -191,6 +192,7 @@ const DEFAULT_TITLE = 'Beer Cheer: a crafty lil beer game'
 const PAGE_TITLES = {
   '/': DEFAULT_TITLE,
   '/play': 'Play Beer Cheer in your browser | Beer Cheer',
+  '/watch-face': 'Beer Cheer Watch Face for Wear OS | Beer Cheer',
   '/blog': 'Dev blog | Beer Cheer',
   '/beer-cheer-open-testing': 'Android open testing | Beer Cheer',
   '/privacy-policy': 'Privacy Policy | Beer Cheer',
@@ -711,6 +713,21 @@ function PrivacyPolicyPage() {
           Your continued use of the Services following the posting of changes to
           these terms will mean you accept those changes.
         </p>
+
+        <section id="watch-face" className="wf-privacy-callout">
+          <h2>Beer Cheer Watch Face (Wear OS)</h2>
+          <p>
+            The <strong>Beer Cheer Watch Face</strong> app for Wear OS (package{' '}
+            <code>com.beercheer.watchface</code>) is built with Android Watch Face Format 4 and
+            contains no executable code, no analytics, no advertising SDKs, and no network
+            permissions.
+          </p>
+          <p>
+            It does not collect, store, transmit, or share any personal or health data. Daily step
+            progress, battery level, time, date, and user-chosen watch complications are read and
+            rendered strictly on your device by Wear OS.
+          </p>
+        </section>
 
         <h2>Table of Contents</h2>
         <ul>
@@ -1331,6 +1348,21 @@ function TermsOfUsePage() {
           By using the Services, you accept these Terms and the Privacy Policy. If
           you do not agree, do not use the Services.
         </p>
+
+        <section id="watch-face" className="wf-privacy-callout">
+          <h2>Beer Cheer Watch Face (Wear OS)</h2>
+          <p>
+            The <strong>Beer Cheer Watch Face</strong> app for Wear OS (package{' '}
+            <code>com.beercheer.watchface</code>) is built with Android Watch Face Format 4 and
+            contains no executable code, no analytics, no advertising SDKs, and no network
+            permissions.
+          </p>
+          <p>
+            It does not collect, store, transmit, or share any personal or health data. Daily step
+            progress, battery level, time, date, and user-chosen watch complications are read and
+            rendered strictly on your device by Wear OS.
+          </p>
+        </section>
 
         <h2>Table of Contents</h2>
         <ol className="legal-toc">
@@ -2792,6 +2824,7 @@ function SiteFooter() {
           <Link to="/terms-of-use">Terms of Use</Link> |{' '}
           <Link to="/blog">Blog</Link> |{' '}
           <Link to="/play">Play</Link> |{' '}
+          <Link to="/watch-face">Watch Face</Link> |{' '}
           <a
             href="https://www.teepublic.com/user/beer-cheer"
             target="_blank"
@@ -2828,6 +2861,7 @@ function App() {
         <Route path="/admin/blogs" element={<AdminBlogsPage />} />
         <Route path="/admin/blogs/:postId" element={<AdminBlogDetailsPage />} />
         <Route path="/play" element={<UnityPage />} />
+        <Route path="/watch-face" element={<WatchFacePage footer={<SiteFooter />} />} />
         <Route path="/unity" element={<Navigate to="/play" replace />} />
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="/terms-of-use" element={<TermsOfUsePage />} />
